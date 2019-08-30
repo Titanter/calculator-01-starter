@@ -2,9 +2,9 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/01-calculator.iml" filepath="$PROJECT_DIR$/01-calculator.iml" />
       <module fileurl="file://$PROJECT_DIR$/app/app.iml" filepath="$PROJECT_DIR$/app/app.iml" />
-      <module fileurl="file://$PROJECT_DIR$/.idea/calculator-starter.iml" filepath="$PROJECT_DIR$/.idea/calculator-starter.iml" />
+      <module fileurl="file://$PROJECT_DIR$/calculator-01-starterx.iml" filepath="$PROJECT_DIR$/calculator-01-starterx.iml" />
+      <module fileurl="file://$PROJECT_DIR$/app/calculator-01-starterx-app.iml" filepath="$PROJECT_DIR$/app/calculator-01-starterx-app.iml" />
     </modules>
   </component>
 </project>

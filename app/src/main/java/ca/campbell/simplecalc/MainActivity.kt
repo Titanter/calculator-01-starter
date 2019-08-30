@@ -37,7 +37,8 @@ class MainActivity : Activity() {
     // TODO: replace with code that adds the two input numbers
     fun addNums(v: View) {
         num1 = java.lang.Double.parseDouble(etNumber1.text.toString())
-        result.text = java.lang.Double.toString(2 * num1)
+        //  result.text = java.lang.Double.toString(2 * num1)    OK but not kotlin
+        result.text = (2* num1).toString()
     }  //addNums()
 
 }
